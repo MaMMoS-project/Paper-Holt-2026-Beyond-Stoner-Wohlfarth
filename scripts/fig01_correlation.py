@@ -1,10 +1,9 @@
 """Paper Fig. 1: Pearson and Spearman correlation heatmaps.
 
-Reproduces plots.ipynb cells 12-13 exactly (seaborn heatmap): upper triangle
-+ diagonal shown (matches the notebook's mask, which hides the strict lower
-triangle), a heavy black line separating the 3 inputs from the 3 outputs,
-and a per-panel "<Method> Correlation" colorbar. Uses the full valid
-dataset (dropna only), not the training-floored one.
+Seaborn heatmap showing the upper triangle + diagonal only (the mask hides
+the strict lower triangle), a heavy black line separating the 3 inputs from
+the 3 outputs, and a per-panel "<Method> Correlation" colorbar. Uses the
+full valid dataset (dropna only), not the training-floored one.
 
 Output: output/correlation.pdf
 """

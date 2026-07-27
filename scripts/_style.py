@@ -1,9 +1,9 @@
 """Shared plotting style and helpers used by every figure script.
 
-Mirrors the house style of the original pipeline's scripts/bsw_common.py and
-scripts/make_figures.py exactly: rcParams, colours, unit scaling, and the
-parity-plot helper. Importing this module applies the rcParams update as a
-side effect, matching the original scripts' behaviour.
+House plotting style shared by all figure scripts: rcParams, colours, unit
+scaling, and the parity-plot helper. Importing this module applies the
+rcParams update as a side effect, so every figure script picks up the same
+style just by importing it.
 """
 from pathlib import Path
 
@@ -19,15 +19,14 @@ OUTPUT = REPO / "output"
 
 MU0 = 4e-7 * np.pi
 
-# Default matplotlib style: full box frame (all 4 spines), no custom despine
-# -- the owner's notebook (plots.ipynb cell 0) sets no style at all.
+# Default matplotlib style: full box frame (all 4 spines), no custom despine.
 plt.rcParams.update({
     "font.size": 9, "axes.labelsize": 10, "figure.dpi": 200,
     "savefig.bbox": "tight",
 })
 HARD_C, SOFT_C, LINE_C = "#c1272d", "#0000a7", "#333333"
 
-# Owner's plot-label conventions, with SI-prefixed units carried in the
+# Plot-label conventions used throughout: SI-prefixed units carried in the
 # label instead of a x10^n offset near the axis.
 UNITS = {
     "Hc (A/m)": (1e6, "MA/m"),
@@ -56,7 +55,7 @@ def pred_label(col):
 
 
 def parity(ax, true, pred, xlabel, ylabel, yerr=None):
-    """Linear parity plot with a black dashed y=x guide line (owner's house style).
+    """Linear parity plot with a black dashed y=x guide line (house style).
 
     Linear axes, equal box aspect, dotted grid, no MSE/R^2 text box on the
     axes. Axis limits come from the data only, never the error bars, so
@@ -86,6 +85,6 @@ def parity(ax, true, pred, xlabel, ylabel, yerr=None):
 
 
 def save(fig, name):
-    OUTPUT.mkdir(exist_ok=True)
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUTPUT / name, dpi=200)
     plt.close(fig)

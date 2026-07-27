@@ -1,9 +1,9 @@
-[project]
+[workspace]
 authors = ["Sam Holt <samjrholt@gmail.com>"]
 channels = ["conda-forge"]
 description = "Figure reproduction code and data for the Beyond Stoner-Wohlfarth paper"
 name = "holt-2026-beyond-stoner-wohlfarth"
-platforms = ["linux-64"]
+platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
 version = "0.1.0"
 
 [tasks]
@@ -30,7 +30,7 @@ mkdir -p output
 for f in scripts/fig*.py scripts/si*.py; do python "$f"; done
 cp assets/workflow.png output/workflow.png
 '"""
-publish = "sh -c 'mkdir -p ../ML-BSW-micromagnetics/figures && cp output/*.pdf ../ML-BSW-micromagnetics/figures/'"
+publish = "sh -c 'dst=${BSW_PAPER_FIGURES:-../ML-BSW-micromagnetics/figures}; [ -d \"$dst\" ] || { echo \"target $dst not found; set BSW_PAPER_FIGURES\" >&2; exit 1; }; cp output/*.pdf output/workflow.png \"$dst/\"'"
 
 [dependencies]
 python = "==3.13.3"

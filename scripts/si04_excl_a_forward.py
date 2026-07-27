@@ -1,6 +1,6 @@
 """SI Fig. 4: feature-selection (exclude-A) forward-model parity plots (6 panels), log space.
 
-Reads results/forward_excl_a_results.csv. Log-transformed axis labels:
+Reads data/forward_excl_a_results.csv. Log-transformed axis labels:
 ln(1 + quantity / unit), consistent across all six parity panels.
 
 Output: output/si_excl_a_hc_train.pdf, si_excl_a_hc_test.pdf,

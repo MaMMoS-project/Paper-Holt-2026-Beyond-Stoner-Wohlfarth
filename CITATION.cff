@@ -23,5 +23,32 @@ authors:
     given-names: Andreas
   - family-names: Fangohr
     given-names: Hans
-year: 2026
-status: "in preparation"
+license: MIT
+version: 0.1.0
+repository-code: "https://github.com/MaMMoS-project/Holt-2026-Beyond-Stoner-Wohlfarth"
+preferred-citation:
+  type: article
+  title: "Beyond Stoner-Wohlfarth: machine-learning models and symbolic regression of hard-magnet properties"
+  authors:
+    - family-names: Holt
+      given-names: "Samuel J. R."
+    - family-names: Winkler
+      given-names: Christina
+    - family-names: Colnaghi
+      given-names: Timoteo
+    - family-names: Lang
+      given-names: Martin
+    - family-names: Pathak
+      given-names: Swapneel
+    - family-names: Petrocchi
+      given-names: Andrea
+    - family-names: Adams
+      given-names: Michael
+    - family-names: Schrefl
+      given-names: Thomas
+    - family-names: Marek
+      given-names: Andreas
+    - family-names: Fangohr
+      given-names: Hans
+  year: 2026
+  notes: "In preparation"

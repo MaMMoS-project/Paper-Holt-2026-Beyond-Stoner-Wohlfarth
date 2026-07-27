@@ -1,6 +1,6 @@
 """SI Fig. 2: coverage of the valid dataset in the Ms - A plane.
 
-Mirrors plots.ipynb cell 4's plot() layout: linear axes, plain scatter.
+Linear axes, plain scatter.
 
 Output: output/coverage_ms_a.pdf
 """

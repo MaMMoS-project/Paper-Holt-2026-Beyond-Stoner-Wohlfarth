@@ -1,6 +1,6 @@
 """Paper Fig. 10: random forest inverse-model parity plots (6 panels).
 
-Reads results/inverse_results.csv. Two files per target: a plain-scatter
+Reads data/inverse_results.csv. Two files per target: a plain-scatter
 *_train panel and a jackknife-confidence-interval *_test panel.
 
 Output: output/inverse_ms_train.pdf, inverse_ms_test.pdf,

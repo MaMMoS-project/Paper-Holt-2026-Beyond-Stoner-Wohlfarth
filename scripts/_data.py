@@ -22,9 +22,6 @@ from scripts._style import DATA
 
 RAW_CSV = DATA / "single_grain_cube_50nm_aligned.csv"
 
-FORWARD_INPUTS = ["Ms (A/m)", "A (J/m)", "K (J/m^3)"]
-FORWARD_OUTPUTS = ["Hc (A/m)", "Mr (A/m)", "BHmax (J/m^3)"]
-
 _CACHE = {}
 
 
@@ -47,7 +44,7 @@ def load_full_dataset():
 
 
 def load_dataset():
-    """Load and filter the simulation CSV exactly as the MPCDF pipeline run() does."""
+    """Load the simulation CSV and apply the training-floor filters (Mr, Hc >= 1e4 A/m)."""
     content = pd.read_csv(RAW_CSV, comment="#")
     counts = {"total": len(content)}
     df = _clean(content)

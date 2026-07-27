@@ -1,8 +1,8 @@
 """Paper Fig. 4: Stoner-Wohlfarth and Kronmueller coercive-field parity plots.
 
-Reads results/analytical_results.csv (hard-magnet subset, all rows, as in
-the owner's notebook -- the paper's quoted metrics use the held-out test
-split, but the figures show every sample).
+Reads data/analytical_results.csv (hard-magnet subset, all rows -- the
+paper's quoted metrics use the held-out test split, but the figures show
+every sample).
 
 Output: output/hc_sw.pdf, output/hc_kron.pdf
 """

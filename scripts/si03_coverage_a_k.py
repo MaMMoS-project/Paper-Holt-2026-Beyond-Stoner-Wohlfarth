@@ -1,6 +1,6 @@
 """SI Fig. 3: coverage of the valid dataset in the A - K plane.
 
-Mirrors plots.ipynb cell 4's plot() layout: linear axes, plain scatter.
+Linear axes, plain scatter.
 
 Output: output/coverage_a_k.pdf
 """

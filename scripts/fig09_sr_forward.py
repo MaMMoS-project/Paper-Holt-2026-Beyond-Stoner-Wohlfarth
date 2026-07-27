@@ -1,7 +1,7 @@
 """Paper Fig. 9: symbolic-regression forward-law parity plots (6 panels).
 
 Renders SR parity figures from the stored pred_SR columns in
-results/forward_results.csv (no refitting). The SR laws carry no per-sample
+data/forward_results.csv (no refitting). The SR laws carry no per-sample
 uncertainty, so test figures have no error bars.
 
 Output: output/sr_forward_hc_train.pdf, sr_forward_hc_test.pdf,

@@ -1,6 +1,6 @@
 """Paper Fig. 7: random forest forward-model parity plots (6 panels).
 
-Reads results/forward_results.csv. Two files per target: a plain-scatter
+Reads data/forward_results.csv. Two files per target: a plain-scatter
 *_train panel and a jackknife-confidence-interval *_test panel.
 
 Output: output/forward_hc_train.pdf, forward_hc_test.pdf,

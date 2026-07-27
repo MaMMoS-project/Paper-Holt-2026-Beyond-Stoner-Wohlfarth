@@ -1,7 +1,6 @@
 """Paper Fig. 2: k-means hard/soft clusters in the Ms - Mr/Ms plane.
 
-Linear axes throughout (owner's notebook never uses log axes); full valid
-dataset, not the training-floored one.
+Linear axes throughout; full valid dataset, not the training-floored one.
 
 Output: output/kmeans.pdf
 """

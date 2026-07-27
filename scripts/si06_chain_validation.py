@@ -2,7 +2,7 @@
 
 Shows the paper's released chain (validity classifier, hard/soft router,
 and RF regressors from the canonical pipeline run), read from
-results/chain_validation_ours_rf.csv. Colours follow the paper convention:
+data/chain_validation_ours_rf.csv. Colours follow the paper convention:
 hard in HARD_C, soft in SOFT_C.
 
 Output: output/chain_validation_hc.pdf, chain_validation_mr.pdf,
@@ -17,10 +17,9 @@ if __package__ in {None, ""}:
 import numpy as np
 import pandas as pd
 
-from scripts._data import add_clusters, load_dataset
+from scripts._data import RAW_CSV, add_clusters, load_dataset
 from scripts._style import DATA, HARD_C, OUTPUT, SOFT_C, obs_label, plt, pred_label, scaled
 
-RAW_CSV = DATA / "single_grain_cube_50nm_aligned.csv"
 RESULT = DATA / "chain_validation_ours_rf.csv"
 
 TARGETS = [
@@ -124,7 +123,7 @@ def _plot_target(chain, outcomes, true_col, pred_col, unit_col, filename):
     ax.grid(True, linestyle=":", linewidth=0.5)
     ax.legend()
     fig.tight_layout()
-    OUTPUT.mkdir(exist_ok=True)
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUTPUT / filename, dpi=200)
     plt.close(fig)
 
