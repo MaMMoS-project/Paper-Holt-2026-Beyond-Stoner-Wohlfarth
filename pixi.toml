@@ -1,0 +1,41 @@
+[project]
+authors = ["Sam Holt <samjrholt@gmail.com>"]
+channels = ["conda-forge"]
+description = "Figure reproduction code and data for the Beyond Stoner-Wohlfarth paper"
+name = "holt-2026-beyond-stoner-wohlfarth"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+fig01 = "python scripts/fig01_correlation.py"
+fig02 = "python scripts/fig02_kmeans.py"
+fig03 = "python scripts/fig03_kappa.py"
+fig04 = "python scripts/fig04_hc_analytical.py"
+fig05 = "python scripts/fig05_mr_analytical.py"
+fig06 = "python scripts/fig06_bhmax_analytical.py"
+fig07 = "python scripts/fig07_forward_rf.py"
+fig08 = "python scripts/fig08_fi_forward.py"
+fig09 = "python scripts/fig09_sr_forward.py"
+fig10 = "python scripts/fig10_inverse_rf.py"
+fig11 = "python scripts/fig11_fi_inverse.py"
+si01 = "python scripts/si01_msk_plane.py"
+si02 = "python scripts/si02_coverage_ms_a.py"
+si03 = "python scripts/si03_coverage_a_k.py"
+si04 = "python scripts/si04_excl_a_forward.py"
+si05 = "python scripts/si05_excl_a_fi.py"
+si06 = "python scripts/si06_chain_validation.py"
+figures = """sh -c '
+set -e
+mkdir -p output
+for f in scripts/fig*.py scripts/si*.py; do python "$f"; done
+cp assets/workflow.png output/workflow.png
+'"""
+publish = "sh -c 'mkdir -p ../ML-BSW-micromagnetics/figures && cp output/*.pdf ../ML-BSW-micromagnetics/figures/'"
+
+[dependencies]
+python = "==3.13.3"
+pandas = "==2.2.3"
+numpy = "==2.2.5"
+seaborn = "==0.13.2"
+matplotlib = "==3.10.1"
+scikit-learn = "==1.6.1"

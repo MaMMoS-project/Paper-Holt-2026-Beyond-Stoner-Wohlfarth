@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper it accompanies."
+title: "Beyond Stoner-Wohlfarth: machine-learning models and symbolic regression of hard-magnet properties"
+type: software
+authors:
+  - family-names: Holt
+    given-names: "Samuel J. R."
+  - family-names: Winkler
+    given-names: Christina
+  - family-names: Colnaghi
+    given-names: Timoteo
+  - family-names: Lang
+    given-names: Martin
+  - family-names: Pathak
+    given-names: Swapneel
+  - family-names: Petrocchi
+    given-names: Andrea
+  - family-names: Adams
+    given-names: Michael
+  - family-names: Schrefl
+    given-names: Thomas
+  - family-names: Marek
+    given-names: Andreas
+  - family-names: Fangohr
+    given-names: Hans
+year: 2026
+status: "in preparation"
