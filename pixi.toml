@@ -7,27 +7,27 @@ platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
 version = "0.1.0"
 
 [tasks]
-fig01 = "python scripts/fig01_correlation.py"
-fig02 = "python scripts/fig02_kmeans.py"
-fig03 = "python scripts/fig03_kappa.py"
-fig04 = "python scripts/fig04_hc_analytical.py"
-fig05 = "python scripts/fig05_mr_analytical.py"
-fig06 = "python scripts/fig06_bhmax_analytical.py"
-fig07 = "python scripts/fig07_forward_rf.py"
-fig08 = "python scripts/fig08_fi_forward.py"
-fig09 = "python scripts/fig09_sr_forward.py"
-fig10 = "python scripts/fig10_inverse_rf.py"
-fig11 = "python scripts/fig11_fi_inverse.py"
-si01 = "python scripts/si01_msk_plane.py"
-si02 = "python scripts/si02_coverage_ms_a.py"
-si03 = "python scripts/si03_coverage_a_k.py"
-si04 = "python scripts/si04_excl_a_forward.py"
-si05 = "python scripts/si05_excl_a_fi.py"
-si06 = "python scripts/si06_chain_validation.py"
+bhmax_analytical = "python scripts/bhmax_analytical.py"
+chain_validation = "python scripts/chain_validation.py"
+correlation = "python scripts/correlation.py"
+coverage_a_k = "python scripts/coverage_a_k.py"
+coverage_ms_a = "python scripts/coverage_ms_a.py"
+excl_a_fi = "python scripts/excl_a_fi.py"
+excl_a_forward = "python scripts/excl_a_forward.py"
+fi_forward = "python scripts/fi_forward.py"
+fi_inverse = "python scripts/fi_inverse.py"
+forward_rf = "python scripts/forward_rf.py"
+hc_analytical = "python scripts/hc_analytical.py"
+inverse_rf = "python scripts/inverse_rf.py"
+kappa = "python scripts/kappa.py"
+kmeans = "python scripts/kmeans.py"
+mr_analytical = "python scripts/mr_analytical.py"
+msk_plane = "python scripts/msk_plane.py"
+sr_forward = "python scripts/sr_forward.py"
 figures = """sh -c '
 set -e
 mkdir -p output
-for f in scripts/fig*.py scripts/si*.py; do python "$f"; done
+for f in scripts/[!_]*.py; do python "$f"; done
 cp assets/workflow.png output/workflow.png
 '"""
 publish = "sh -c 'dst=${BSW_PAPER_FIGURES:-../ML-BSW-micromagnetics/figures}; [ -d \"$dst\" ] || { echo \"target $dst not found; set BSW_PAPER_FIGURES\" >&2; exit 1; }; cp output/*.pdf output/workflow.png \"$dst/\"'"
