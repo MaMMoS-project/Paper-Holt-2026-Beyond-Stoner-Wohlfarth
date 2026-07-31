@@ -24,8 +24,8 @@ def main():
                          (~df.hard, SOFT_C, "soft")]:
         ax.scatter(scaled("Ms (A/m)", df.loc[mask, "Ms (A/m)"]),
                    ratio[mask], s=2.25, c=c, alpha=0.2, label=lbl, rasterized=True)
-    ax.set_xlabel(r"$M_s$ (MA/m)")
-    ax.set_ylabel(r"$M_r/M_s$")
+    ax.set_xlabel(r"$M_\mathrm{s}$ (MA/m)")
+    ax.set_ylabel(r"$M_\mathrm{r}/M_\mathrm{s}$")
     ax.legend()
     save(fig, "kmeans.pdf")
     print("wrote kmeans.pdf")

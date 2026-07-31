@@ -26,8 +26,8 @@ def main():
     ms = np.linspace(df["Ms (A/m)"].min(), df["Ms (A/m)"].max(), 200)
     ax.plot(scaled("Ms (A/m)", ms),
             scaled("K (J/m^3)", MU0 * ms**2 / 6), "--", c=LINE_C, lw=1.0,
-            label=r"$K=\mu_0 M_s^2/6$")
-    ax.set_xlabel(r"$M_s$ (MA/m)")
+            label=r"$K=\mu_0 M_\mathrm{s}^2/6$")
+    ax.set_xlabel(r"$M_\mathrm{s}$ (MA/m)")
     ax.set_ylabel(r"$K$ (MJ/m$^3$)")
     ax.grid(True, linestyle=":", linewidth=0.5)
     ax.legend()

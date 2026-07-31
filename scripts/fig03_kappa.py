@@ -26,8 +26,8 @@ def main():
     ax.axvline(1 / np.sqrt(6), ls="--", c=LINE_C, lw=0.8,
                label=r"$\kappa = 1/\sqrt{6}$")
     ax.set_xscale("log")
-    ax.set_xlabel(r"$\kappa=\sqrt{K/\mu_0 M_s^2}$")
-    ax.set_ylabel(r"$M_r/M_s$")
+    ax.set_xlabel(r"$\kappa=\sqrt{K/\mu_0 M_\mathrm{s}^2}$")
+    ax.set_ylabel(r"$M_\mathrm{r}/M_\mathrm{s}$")
     ax.grid(True, linestyle=":", linewidth=0.5)
     ax.legend()
     save(fig, "kappa.pdf")

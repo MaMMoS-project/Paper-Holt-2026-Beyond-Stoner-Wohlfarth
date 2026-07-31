@@ -1,7 +1,7 @@
 # Beyond Stoner-Wohlfarth: figure reproduction
 
 This repository reproduces every figure of the paper "Beyond Stoner-Wohlfarth:
-machine-learning models and symbolic regression of hard-magnet properties"
+Machine-Learning Models and Symbolic Regression of Hard-Magnet Properties"
 from committed CSV data. Each script in `scripts/` regenerates one paper
 figure (a `\begin{figure}` environment, possibly multi-panel) from the
 results already stored in `data/` -- no model training, no simulation, and
@@ -96,8 +96,8 @@ ML-models pipeline itself.
 
 If you use this code, please cite it via `CITATION.cff` (GitHub's "Cite this
 repository" button uses this file automatically). The accompanying paper is
-"Beyond Stoner-Wohlfarth: machine-learning models and symbolic regression of
-hard-magnet properties" (in preparation); a preprint link will be added here
+"Beyond Stoner-Wohlfarth: Machine-Learning Models and Symbolic Regression of
+Hard-Magnet Properties" (in preparation); a preprint link will be added here
 once available.
 
 This repository is part of the MaMMoS project:

@@ -21,8 +21,8 @@ def main():
     an = pd.read_csv(DATA / "analytical_results.csv")
 
     for pred_col, ylabel, name in [
-            ("sw Hc (A/m)", r"Stoner--Wohlfarth $H_A$ (MA/m)", "hc_sw.pdf"),
-            ("kron Hc (A/m)", "Kronmüller $H_c$ (MA/m)", "hc_kron.pdf")]:
+            ("sw Hc (A/m)", r"Stoner--Wohlfarth $H_\mathrm{A}$ (MA/m)", "hc_sw.pdf"),
+            ("kron Hc (A/m)", "Kronmüller $H_\mathrm{c}$ (MA/m)", "hc_kron.pdf")]:
         fig, ax = plt.subplots(figsize=(3.4, 3.4))
         parity(ax, scaled("Hc (A/m)", an["Hc (A/m)"]),
                scaled("Hc (A/m)", an[pred_col]),

@@ -12,7 +12,7 @@ import json
 
 from scripts._style import DATA, HARD_C, plt, save
 
-FI_LABELS = {"Ms (A/m)": r"$M_s$", "K (J/m^3)": r"$K$"}
+FI_LABELS = {"Ms (A/m)": r"$M_\mathrm{s}$", "K (J/m^3)": r"$K$"}
 
 
 def main():

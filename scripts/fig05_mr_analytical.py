@@ -18,7 +18,7 @@ def main():
     fig, ax = plt.subplots(figsize=(3.4, 3.4))
     parity(ax, scaled("Mr (A/m)", an["Mr (A/m)"]),
            scaled("Mr (A/m)", an["analyt Mr (A/m)"]),
-           obs_label("Mr (A/m)"), "$M_s$ (MA/m)")
+           obs_label("Mr (A/m)"), "$M_\mathrm{s}$ (MA/m)")
     fig.tight_layout()
     save(fig, "mr_analytical.pdf")
     print("wrote mr_analytical.pdf")

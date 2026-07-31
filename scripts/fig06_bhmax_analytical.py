@@ -18,7 +18,7 @@ def main():
     fig, ax = plt.subplots(figsize=(3.4, 3.4))
     parity(ax, scaled("BHmax (J/m^3)", an["BHmax (J/m^3)"]),
            scaled("BHmax (J/m^3)", an["analyt BHmax (J/m^3)"]),
-           obs_label("BHmax (J/m^3)"), r"$\mu_0 M_s^2/4$ (MJ/m$^3$)")
+           obs_label("BHmax (J/m^3)"), r"$\mu_0 M_\mathrm{s}^2/4$ (MJ/m$^3$)")
     fig.tight_layout()
     save(fig, "bhmax_analytical.pdf")
     print("wrote bhmax_analytical.pdf")

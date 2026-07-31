@@ -13,9 +13,9 @@ import json
 from scripts._style import DATA, HARD_C, plt, save
 
 FI_LABELS = {
-    "Ms (A/m)": r"$M_s$", "A (J/m)": r"$A$", "K (J/m^3)": r"$K$",
-    "Hc (A/m)": r"$H_c$", "Mr (A/m)": r"$M_r$",
-    "BHmax (J/m^3)": r"$BH_{max}$",
+    "Ms (A/m)": r"$M_\mathrm{s}$", "A (J/m)": r"$A$", "K (J/m^3)": r"$K$",
+    "Hc (A/m)": r"$H_\mathrm{c}$", "Mr (A/m)": r"$M_\mathrm{r}$",
+    "BHmax (J/m^3)": r"$BH_\mathrm{max}$",
 }
 
 

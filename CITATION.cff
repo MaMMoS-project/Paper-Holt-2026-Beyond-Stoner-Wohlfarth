@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper it accompanies."
-title: "Beyond Stoner-Wohlfarth: machine-learning models and symbolic regression of hard-magnet properties"
+title: "Beyond Stoner-Wohlfarth: Machine-Learning Models and Symbolic Regression of Hard-Magnet Properties"
 type: software
 authors:
   - family-names: Holt
@@ -25,10 +25,10 @@ authors:
     given-names: Hans
 license: MIT
 version: 0.1.0
-repository-code: "https://github.com/MaMMoS-project/Holt-2026-Beyond-Stoner-Wohlfarth"
+repository-code: "https://github.com/MaMMoS-project/Paper-Holt-2026-Beyond-Stoner-Wohlfarth"
 preferred-citation:
   type: article
-  title: "Beyond Stoner-Wohlfarth: machine-learning models and symbolic regression of hard-magnet properties"
+  title: "Beyond Stoner-Wohlfarth: Machine-Learning Models and Symbolic Regression of Hard-Magnet Properties"
   authors:
     - family-names: Holt
       given-names: "Samuel J. R."

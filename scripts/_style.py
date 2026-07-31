@@ -37,8 +37,8 @@ UNITS = {
     "K (J/m^3)": (1e6, r"MJ/m$^3$"),
 }
 SYMBOLS = {
-    "Hc (A/m)": r"$H_c$", "Mr (A/m)": r"$M_r$", "Ms (A/m)": r"$M_s$",
-    "BHmax (J/m^3)": r"$BH_{max}$", "A (J/m)": r"$A$", "K (J/m^3)": r"$K$",
+    "Hc (A/m)": r"$H_\mathrm{c}$", "Mr (A/m)": r"$M_\mathrm{r}$", "Ms (A/m)": r"$M_\mathrm{s}$",
+    "BHmax (J/m^3)": r"$BH_\mathrm{max}$", "A (J/m)": r"$A$", "K (J/m^3)": r"$K$",
 }
 
 

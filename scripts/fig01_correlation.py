@@ -22,7 +22,7 @@ from scripts._style import save
 
 COLS = ["Ms (A/m)", "A (J/m)", "K (J/m^3)",
         "Hc (A/m)", "Mr (A/m)", "BHmax (J/m^3)"]
-TICK_LABELS = [r"$M_s$", r"$A$", r"$K$", r"$H_c$", r"$M_r$", r"$BH_{max}$"]
+TICK_LABELS = [r"$M_\mathrm{s}$", r"$A$", r"$K$", r"$H_\mathrm{c}$", r"$M_\mathrm{r}$", r"$BH_\mathrm{max}$"]
 
 
 def plot_correlation(data, ax, title):
